@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0e0c0d">
+  <title>SamotnikDev — Поддержать разработку</title>
+  <meta name="description" content="Твоя поддержка очень важна. Telegram, Donatello и DonatePay — SamotnikDev.">
+  <meta property="og:title" content="SamotnikDev">
+  <meta property="og:description" content="Твоя поддержка очень важна">
+  <meta property="og:type" content="website">
+  <!-- При желании позже можно добавить favicon.png и og-image.jpg в assets/ и раскомментировать строки ниже:
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta property="og:image" content="assets/og-image.jpg">
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="embers" aria-hidden="true"></canvas>
+
+  <main class="page">
+    <section class="hero">
+      <div class="logo-wrap">
+        <h1 class="sr-only">SamotnikDev</h1>
+        <img
+          class="logo"
+          src="assets/logo.png"
+          alt="SamotnikDev"
+          width="1493"
+          height="640"
+          decoding="async"
+        >
+      </div>
+
+      <p class="subtitle">Твоя поддержка очень важна</p>
+
+      <nav class="buttons" aria-label="Ссылки для поддержки">
+        <a
+          class="btn btn-telegram"
+          href="https://web.telegram.org/k/#@SamotnikDev"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="btn-sheen" aria-hidden="true"></span>
+          <span class="btn-row">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+            </svg>
+            <span class="btn-title">Telegram</span>
+          </span>
+        </a>
+
+        <a
+          class="btn btn-donate"
+          href="https://donatello.to/SamotnikDev"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="btn-sheen" aria-hidden="true"></span>
+          <span class="btn-row">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <span class="btn-title">Кнопка помощи</span>
+          </span>
+          <span class="btn-badge">Украина/Мир</span>
+        </a>
+
+        <a
+          class="btn btn-donate"
+          href="https://new.donatepay.ru/donate/1548547"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="btn-sheen" aria-hidden="true"></span>
+          <span class="btn-row">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <span class="btn-title">Кнопка помощи</span>
+          </span>
+          <span class="btn-badge">Мир/РФ</span>
+        </a>
+      </nav>
+    </section>
+
+    <footer class="footer">© SamotnikDev</footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
